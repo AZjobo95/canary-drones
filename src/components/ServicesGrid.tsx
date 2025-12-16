@@ -10,7 +10,7 @@ const services = [
 		icon: Home,
 		image:
 			'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80',
-		link: '/services/residential-real-estate',
+		link: '/services/residential-real-estate/',
 	},
 	{
 		title: 'Commercial Real Estate',
@@ -19,7 +19,7 @@ const services = [
 		icon: Building2,
 		image:
 			'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80',
-		link: '/services/commercial-real-estate',
+		link: '/services/commercial-real-estate/',
 	},
 	{
 		title: 'Construction Sites',
@@ -28,7 +28,7 @@ const services = [
 		icon: HardHat,
 		image:
 			'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80',
-		link: '/services/construction-sites',
+		link: '/services/construction-sites/',
 	},
 	{
 		title: 'Events & Weddings',
@@ -37,7 +37,7 @@ const services = [
 		icon: Camera,
 		image:
 			'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80',
-		link: '/services/events-weddings',
+		link: '/services/events-weddings/',
 	},
 	{
 		title: 'Search & Rescue',
@@ -46,7 +46,7 @@ const services = [
 		icon: Search,
 		image:
 			'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80',
-		link: '/services/search-rescue',
+		link: '/services/search-rescue/',
 	},
 	{
 		title: 'Thermal Inspections',
@@ -55,7 +55,7 @@ const services = [
 		icon: Thermometer,
 		image:
 			'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80',
-		link: '/services/thermal-inspections',
+		link: '/services/thermal-inspections/',
 	},
 ];
 

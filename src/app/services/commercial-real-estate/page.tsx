@@ -52,30 +52,27 @@ export default function CommercialRealEstatePage() {
                 We specialize in creating marketing assets for office parks, retail centers, industrial complexes, and large-scale land development projects. Reduce days on market and attract high-quality tenants with professional aerial data.
               </p>
               
-              <div className="space-y-4">
+              <div className="space-y-4 mb-8">
                 {[
                   'Large-Scale Site Overviews',
-                  'Traffic Flow & Access Analysis',
-                  'Proximity to Amenities Visualization',
+                  'Traffic Flow Analysis',
                   'Marketing Video Production',
-                  'Detailed Property Mapping'
+                  'Detailed Property Mapping',
+                  'Investor Presentation Materials'
                 ].map((item) => (
-                  <div key={item} className="flex items-center text-gray-700">
+                  <div key={item} className="flex items-center">
                     <CheckCircle className="text-red-600 mr-3 h-5 w-5 flex-shrink-0" />
-                    <span className="font-medium">{item}</span>
+                    <span className="text-gray-700">{item}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="mt-10">
-                <Link 
-                  href="/#contact" 
-                  className="inline-flex items-center bg-red-600 text-white px-8 py-3 rounded-md font-bold hover:bg-red-700 transition-colors shadow-lg hover:shadow-xl"
-                >
-                  Request a Quote
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </div>
+              <Link 
+                href="/contact/" 
+                className="inline-flex items-center bg-red-600 text-white px-6 py-3 rounded-md font-bold hover:bg-red-700 transition-colors"
+              >
+                Request a Quote <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
             </div>
             
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">

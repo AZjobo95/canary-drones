@@ -23,17 +23,17 @@ export default function Navbar() {
             <Link href="/" className="text-gray-700 hover:text-red-600 font-medium transition-colors">
               Home
             </Link>
-            <Link href="/services" className="text-gray-700 hover:text-red-600 font-medium transition-colors">
+            <Link href="/services/" className="text-gray-700 hover:text-red-600 font-medium transition-colors">
               Services
             </Link>
-            <Link href="/about" className="text-gray-700 hover:text-red-600 font-medium transition-colors">
+            <Link href="/about/" className="text-gray-700 hover:text-red-600 font-medium transition-colors">
               About
             </Link>
-            <Link href="/contact" className="text-gray-700 hover:text-red-600 font-medium transition-colors">
+            <Link href="/contact/" className="text-gray-700 hover:text-red-600 font-medium transition-colors">
               Contact
             </Link>
             <Link 
-              href="/contact" 
+              href="/contact/" 
               className="bg-red-600 text-white px-5 py-2 rounded-md font-medium hover:bg-red-700 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
             >
               Schedule Now
@@ -65,21 +65,21 @@ export default function Navbar() {
               Home
             </Link>
             <Link 
-              href="/services" 
+              href="/services/" 
               className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-red-600 hover:bg-gray-50"
               onClick={() => setIsOpen(false)}
             >
               Services
             </Link>
             <Link 
-              href="/about" 
+              href="/about/" 
               className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-red-600 hover:bg-gray-50"
               onClick={() => setIsOpen(false)}
             >
               About
             </Link>
             <Link 
-              href="/contact" 
+              href="/contact/" 
               className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-red-600 hover:bg-gray-50"
               onClick={() => setIsOpen(false)}
             >
@@ -87,7 +87,7 @@ export default function Navbar() {
             </Link>
             <div className="pt-4 pb-2">
                 <Link 
-                href="/contact" 
+                href="/contact/" 
                 className="block w-full text-center bg-red-600 text-white px-5 py-3 rounded-md font-medium hover:bg-red-700 transition-colors"
                 onClick={() => setIsOpen(false)}
                 >

@@ -18,7 +18,7 @@ const services = [
     features: ['High-Resolution Aerial Photos', '4K Cinematic Video Tours', 'Neighborhood Context Shots', '24-Hour Turnaround'],
     icon: Home,
     image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80',
-    link: '/services/residential-real-estate',
+    link: '/services/residential-real-estate/',
   },
   {
     id: 'commercial',
@@ -27,7 +27,7 @@ const services = [
     features: ['Large-Scale Site Overviews', 'Traffic Flow Analysis', 'Marketing Video Production', 'Detailed Property Mapping'],
     icon: Building2,
     image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80',
-    link: '/services/commercial-real-estate',
+    link: '/services/commercial-real-estate/',
   },
   {
     id: 'construction',
@@ -36,7 +36,7 @@ const services = [
     features: ['Orthomosaic Site Mapping', 'Progress Time-Lapse', 'Safety Inspection Imagery', '3D Modeling Data'],
     icon: HardHat,
     image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80',
-    link: '/services/construction-sites',
+    link: '/services/construction-sites/',
   },
   {
     id: 'events',
@@ -45,7 +45,7 @@ const services = [
     features: ['Live Streaming Capabilities', 'Cinematic Highlight Reels', 'Group Aerial Portraits', 'Discreet Operation'],
     icon: Camera,
     image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80',
-    link: '/services/events-weddings',
+    link: '/services/events-weddings/',
   },
   {
     id: 'search-rescue',
@@ -54,7 +54,7 @@ const services = [
     features: ['Thermal Imaging', 'Night Vision Capabilities', 'Rapid Deployment', 'Real-Time Video Downlink'],
     icon: Search,
     image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80',
-    link: '/services/search-rescue',
+    link: '/services/search-rescue/',
   },
   {
     id: 'thermal',
@@ -63,7 +63,7 @@ const services = [
     features: ['Roof Moisture Detection', 'Solar Panel Efficiency Checks', 'Electrical System Audits', 'Detailed Thermal Reports'],
     icon: Thermometer,
     image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80',
-    link: '/services/thermal-inspections',
+    link: '/services/thermal-inspections/',
   },
 ];
 
@@ -129,7 +129,7 @@ export default function ServicesPage() {
                     View Details
                   </Link>
                   <Link 
-                    href="/#contact" 
+                    href="/contact/" 
                     className="inline-block border-2 border-red-600 text-red-600 px-8 py-3 rounded-md font-bold hover:bg-red-50 transition-colors"
                   >
                     Request Quote
@@ -149,7 +149,7 @@ export default function ServicesPage() {
             Contact us today to discuss your specific needs and get a custom quote.
           </p>
           <Link 
-            href="/#contact" 
+            href="/contact/" 
             className="inline-block bg-gray-900 text-white px-8 py-4 rounded-md font-bold hover:bg-gray-800 transition-colors"
           >
             Contact Us Now

@@ -102,7 +102,7 @@ export default function AboutPage() {
             Let's discuss your project and how we can help you achieve your goals from a new perspective.
           </p>
           <Link 
-            href="/contact" 
+            href="/contact/" 
             className="inline-block bg-white text-red-600 px-8 py-4 rounded-md font-bold hover:bg-gray-100 transition-colors shadow-lg"
           >
             Get in Touch

@@ -33,13 +33,13 @@ export default function Hero() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up delay-300">
           <Link 
-            href="#contact" 
+            href="/contact/" 
             className="bg-red-600 text-white px-8 py-4 rounded-md font-bold text-lg hover:bg-red-700 transition-transform hover:scale-105 shadow-lg"
           >
             Schedule Now
           </Link>
           <Link 
-            href="#services" 
+            href="/services/" 
             className="bg-white/10 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-md font-bold text-lg hover:bg-white hover:text-gray-900 transition-all hover:scale-105"
           >
             View Services

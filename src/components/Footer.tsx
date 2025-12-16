@@ -35,9 +35,9 @@ export default function Footer() {
             <h3 className="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Navigation</h3>
             <ul className="space-y-3">
               <li><Link href="/" className="text-gray-400 hover:text-red-500 transition-colors">Home</Link></li>
-              <li><Link href="/services" className="text-gray-400 hover:text-red-500 transition-colors">Services</Link></li>
-              <li><Link href="/about" className="text-gray-400 hover:text-red-500 transition-colors">About Us</Link></li>
-              <li><Link href="/contact" className="text-gray-400 hover:text-red-500 transition-colors">Contact</Link></li>
+              <li><Link href="/services/" className="text-gray-400 hover:text-red-500 transition-colors">Services</Link></li>
+              <li><Link href="/about/" className="text-gray-400 hover:text-red-500 transition-colors">About Us</Link></li>
+              <li><Link href="/contact/" className="text-gray-400 hover:text-red-500 transition-colors">Contact</Link></li>
               <li><Link href="#" className="text-gray-400 hover:text-red-500 transition-colors">Privacy Policy</Link></li>
             </ul>
           </div>
@@ -46,11 +46,11 @@ export default function Footer() {
           <div>
             <h3 className="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Services</h3>
             <ul className="space-y-3">
-              <li><Link href="/services/residential-real-estate" className="text-gray-400 hover:text-red-500 transition-colors">Real Estate</Link></li>
-              <li><Link href="/services/construction-sites" className="text-gray-400 hover:text-red-500 transition-colors">Construction</Link></li>
-              <li><Link href="/services/events-weddings" className="text-gray-400 hover:text-red-500 transition-colors">Events & Weddings</Link></li>
-              <li><Link href="/services/thermal-inspections" className="text-gray-400 hover:text-red-500 transition-colors">Thermal Inspections</Link></li>
-              <li><Link href="/services/commercial-real-estate" className="text-gray-400 hover:text-red-500 transition-colors">Video Production</Link></li>
+              <li><Link href="/services/residential-real-estate/" className="text-gray-400 hover:text-red-500 transition-colors">Real Estate</Link></li>
+              <li><Link href="/services/construction-sites/" className="text-gray-400 hover:text-red-500 transition-colors">Construction</Link></li>
+              <li><Link href="/services/events-weddings/" className="text-gray-400 hover:text-red-500 transition-colors">Events & Weddings</Link></li>
+              <li><Link href="/services/thermal-inspections/" className="text-gray-400 hover:text-red-500 transition-colors">Thermal Inspections</Link></li>
+              <li><Link href="/services/commercial-real-estate/" className="text-gray-400 hover:text-red-500 transition-colors">Video Production</Link></li>
             </ul>
           </div>
 

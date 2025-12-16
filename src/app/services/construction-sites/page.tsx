@@ -52,30 +52,27 @@ export default function ConstructionSitesPage() {
                 From initial site surveys to final as-built documentation, we support every phase of construction. Identify potential issues early, verify subcontractor work, and maintain a comprehensive digital record of your build.
               </p>
               
-              <div className="space-y-4">
+              <div className="space-y-4 mb-8">
                 {[
                   'Orthomosaic Site Mapping',
-                  'Progress Time-Lapse Videos',
+                  'Progress Time-Lapse',
                   'Safety Inspection Imagery',
-                  '3D Modeling & Volumetric Measurements',
-                  'Stakeholder Reporting Packages'
+                  '3D Modeling Data',
+                  'Stakeholder Reporting'
                 ].map((item) => (
-                  <div key={item} className="flex items-center text-gray-700">
+                  <div key={item} className="flex items-center">
                     <CheckCircle className="text-red-600 mr-3 h-5 w-5 flex-shrink-0" />
-                    <span className="font-medium">{item}</span>
+                    <span className="text-gray-700">{item}</span>
                   </div>
                 ))}
               </div>
 
-              <div className="mt-10">
-                <Link 
-                  href="/#contact" 
-                  className="inline-flex items-center bg-red-600 text-white px-8 py-3 rounded-md font-bold hover:bg-red-700 transition-colors shadow-lg hover:shadow-xl"
-                >
-                  Discuss Your Project
-                  <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-              </div>
+              <Link 
+                href="/contact/" 
+                className="inline-flex items-center bg-red-600 text-white px-6 py-3 rounded-md font-bold hover:bg-red-700 transition-colors"
+              >
+                Discuss Your Project <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
             </div>
             
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
