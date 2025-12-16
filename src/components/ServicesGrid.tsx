@@ -99,7 +99,7 @@ export default function ServicesGrid() {
 								</p>
 								<Link
 									href={service.link}
-									className="inline-flex items-center text-red-600 font-semibold hover:text-red-700 transition-colors focus:outline-none focus:underline"
+									className="inline-flex items-center text-red-600 font-semibold hover:text-red-700 transition-colors group-hover:translate-x-1 duration-300"
 									aria-label={`Learn more about ${service.title}`}
 								>
 									Learn More
