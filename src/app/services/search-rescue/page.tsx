@@ -19,8 +19,8 @@ export default function SearchRescuePage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&q=80"
-            alt="Grand Canyon Aerial View"
+            src="https://images.unsplash.com/photo-1589820296156-2454bb8a6d54?auto=format&fit=crop&q=80"
+            alt="Search and Rescue Drone Operation"
             fill
             className="object-cover"
             priority
