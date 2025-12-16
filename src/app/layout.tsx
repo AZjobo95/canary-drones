@@ -7,6 +7,15 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   metadataBase: new URL("https://canarydrones.com"), // Replace with actual domain
   title: "Canary Drones | Professional Aerial Photography & Video",
+  referrer: 'origin-when-cross-origin',
+  authors: [{ name: 'Joe Bohannon' }],
+  creator: 'Joe Bohannon',
+  publisher: 'Optimum Dynamics',
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
   description:
     "Premier drone services for real estate, construction, and events. FAA licensed pilots delivering stunning 4K visuals.",
   openGraph: {

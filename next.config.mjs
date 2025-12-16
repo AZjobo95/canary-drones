@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
+  poweredByHeader: false, // Disable the X-Powered-By header for security
   images: {
     unoptimized: true,
     remotePatterns: [
