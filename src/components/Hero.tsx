@@ -11,7 +11,9 @@ export default function Hero() {
           alt="Drone Aerial Photography"
           fill
           className="object-cover"
-          priority
+          priority={true}
+          loading="eager"
+          fetchPriority="high"
           placeholder="blur"
           blurDataURL="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNCRQUFQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQX/wAARCAADAAQDAREAAhEBAxEB/8QABwAAAgMBAQAAAAAAAAAAAAAAAwQCBQYAB//EABgBAAMBAQAAAAAAAAAAAAAAAAABAgME/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AHJ1jXqH/9k="
           sizes="100vw"

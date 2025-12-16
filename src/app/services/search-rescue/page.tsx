@@ -23,7 +23,9 @@ export default function SearchRescuePage() {
             alt="Grand Canyon Search Area"
             fill
             className="object-cover"
-            priority
+            priority={true}
+            loading="eager"
+            fetchPriority="high"
             sizes="100vw"
           />
           <div className="absolute inset-0 bg-black/60" />
