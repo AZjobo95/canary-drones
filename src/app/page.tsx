@@ -28,19 +28,26 @@ export default function Home() {
           <p className="text-lg text-gray-600 mb-8 leading-relaxed">
             Joe Bohannon, owner of Optimum Dynamics, is a results-driven
             professional with over a decade of experience in high-definition video
-            and film production. Based in Phoenix, Arizona, Joe brings a wealth of
-            knowledge from working on major productions like "House Hunters
-            International" and projects for brands like American Express and Ford
-            Motor Company.
+            and film production. As a veteran Production Sound Mixer based in
+            Phoenix, Arizona, Joe has worked on major productions worldwide,
+            including "House Hunters International," "MLB: The Show," and
+            campaigns for global brands like American Express and Ford Motor
+            Company.
           </p>
-          <p className="text-lg text-gray-600 leading-relaxed">
-            Now applying his expertise to aerial cinematography, Joe combines his
-            technical precision with a creative eye to deliver stunning drone
-            footage. Whether it's for real estate, construction, or special
-            events, Joe's commitment to quality ensures that every shot is
-            captured with the same high standards that have defined his career in
-            production sound.
+          <p className="text-lg text-gray-600 mb-8 leading-relaxed">
+            Known for being knowledgeable, personable, and flexible, Joe's
+            philosophy is simple: "Get it right the first time, every time." He
+            brings this same dedication to precision and quality to Canary Drones.
+            By combining his deep understanding of production workflows with
+            advanced aerial cinematography, Joe ensures that every project—whether
+            real estate, construction, or creative—is executed with the highest
+            professional standards.
           </p>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12 opacity-60 grayscale">
+            {/* Placeholder for client logos or equipment brands if needed, 
+                but for now just text is updated as requested. 
+                The ClientLogos component is already above. */}
+          </div>
         </div>
       </section>
 
