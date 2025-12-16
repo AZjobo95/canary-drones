@@ -4,7 +4,8 @@ const nextConfig = {
   trailingSlash: true,
   poweredByHeader: false, // Disable the X-Powered-By header for security
   images: {
-    unoptimized: true,
+    loader: 'custom',
+    loaderFile: './src/image-loader.ts',
     remotePatterns: [
       {
         protocol: 'https',

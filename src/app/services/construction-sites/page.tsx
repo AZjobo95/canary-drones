@@ -24,6 +24,7 @@ export default function ConstructionSitesPage() {
             fill
             className="object-cover"
             priority
+            sizes="100vw"
           />
           <div className="absolute inset-0 bg-black/50" />
         </div>
@@ -81,6 +82,7 @@ export default function ConstructionSitesPage() {
                 alt="Construction Progress"
                 fill
                 className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
           </div>

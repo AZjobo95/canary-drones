@@ -24,6 +24,7 @@ export default function SearchRescuePage() {
             fill
             className="object-cover"
             priority
+            sizes="100vw"
           />
           <div className="absolute inset-0 bg-black/60" />
         </div>
@@ -81,6 +82,7 @@ export default function SearchRescuePage() {
                 alt="Thermal Drone View"
                 fill
                 className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
           </div>
