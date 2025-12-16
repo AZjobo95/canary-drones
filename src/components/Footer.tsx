@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Facebook, Instagram, Youtube, Twitter, MapPin, Phone, Mail } from 'lucide-react';
+import { Facebook, Instagram, Youtube, Twitter, MapPin, Phone } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -61,10 +61,6 @@ export default function Footer() {
               <li className="flex items-start">
                 <Phone className="h-5 w-5 text-red-500 mr-3 mt-1 flex-shrink-0" />
                 <span className="text-gray-400">602-617-8168</span>
-              </li>
-              <li className="flex items-start">
-                <Mail className="h-5 w-5 text-red-500 mr-3 mt-1 flex-shrink-0" />
-                <span className="text-gray-400">info@optimumdynamics.com</span>
               </li>
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 text-red-500 mr-3 mt-1 flex-shrink-0" />
