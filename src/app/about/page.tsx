@@ -42,7 +42,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1521341057461-6eb5f40b0ee9?auto=format&fit=crop&q=80"
+                src="https://productionsoundmixer.org/wp-content/themes/optimumdynamics2/images/img11.png"
                 alt="Joe Bohannon - Founder"
                 fill
                 className="object-cover"

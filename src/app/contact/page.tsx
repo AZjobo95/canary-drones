@@ -1,9 +1,10 @@
 import { Metadata } from 'next';
+import { Mail, Phone, MapPin, Send } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ContactForm from '@/components/ContactForm';
-import { Mail, Phone, MapPin, Send } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Contact Us | Canary Drones',
@@ -15,11 +16,22 @@ export default function ContactPage() {
     <main className="min-h-screen flex flex-col">
       <Navbar />
       
-      {/* Header */}
-      <section className="bg-gray-900 text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Contact Us</h1>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+      {/* Hero Section */}
+      <section className="relative h-[50vh] min-h-[400px] flex items-center justify-center text-white">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80"
+            alt="Contact Canary Drones"
+            fill
+            className="object-cover"
+            priority
+          />
+          <div className="absolute inset-0 bg-black/60" />
+        </div>
+        
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 className="text-4xl md:text-6xl font-bold mb-6">Contact Us</h1>
+          <p className="text-xl md:text-2xl max-w-3xl mx-auto text-gray-200">
             Have a project in mind? We'd love to hear from you. Reach out today for a free consultation and quote.
           </p>
         </div>

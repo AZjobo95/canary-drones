@@ -72,11 +72,22 @@ export default function ServicesPage() {
     <main className="min-h-screen flex flex-col">
       <Navbar />
       
-      {/* Header */}
-      <section className="bg-gray-900 text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Our Professional Services</h1>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+      {/* Hero Section */}
+      <section className="relative h-[50vh] min-h-[400px] flex items-center justify-center text-white">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="https://images.unsplash.com/photo-1508614589041-895b8c9e695e?auto=format&fit=crop&q=80"
+            alt="Drone Services Overview"
+            fill
+            className="object-cover"
+            priority
+          />
+          <div className="absolute inset-0 bg-black/60" />
+        </div>
+        
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 className="text-4xl md:text-6xl font-bold mb-6">Our Professional Services</h1>
+          <p className="text-xl md:text-2xl max-w-3xl mx-auto text-gray-200">
             Delivering precision, quality, and innovation from the sky. Explore our range of specialized drone solutions tailored to your industry.
           </p>
         </div>
