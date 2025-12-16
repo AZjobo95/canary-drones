@@ -71,8 +71,11 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-800 pt-8 text-center">
-          <p className="text-gray-500 text-sm">
+          <p className="text-gray-500 text-sm mb-2">
             &copy; {new Date().getFullYear()} Canary Drones. All Rights Reserved.
+          </p>
+          <p className="text-gray-600 text-xs">
+            <Link href="/privacy-policy" className="hover:text-gray-400 transition-colors">Privacy Policy</Link>
           </p>
         </div>
       </div>
