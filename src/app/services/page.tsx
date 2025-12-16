@@ -53,7 +53,7 @@ const services = [
     description: 'When every second counts, our thermal-equipped drones provide critical support to first responders. We assist in locating missing persons and pets in difficult terrain, day or night.',
     features: ['Thermal Imaging', 'Night Vision Capabilities', 'Rapid Deployment', 'Real-Time Video Downlink'],
     icon: Search,
-    image: 'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&q=80',
+    image: 'https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&q=80',
     link: '/services/search-rescue/',
   },
   {

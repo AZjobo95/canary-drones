@@ -45,7 +45,7 @@ const services = [
 			'Equipped with thermal cameras for day and night operations. We assist local authorities and organizations in locating missing persons or pets.',
 		icon: Search,
 		image:
-			'https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&q=80',
+			'https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&q=80',
 		link: '/services/search-rescue/',
 	},
 	{
