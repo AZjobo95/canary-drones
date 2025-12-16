@@ -38,47 +38,92 @@ export default function AboutPage() {
       </section>
 
       {/* Main Content */}
-      <section className="py-20 bg-white">
+      <section className="py-24 bg-white overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
-              <Image
-                src="/joe-bohannon.webp"
-                alt="Joe Bohannon - Founder"
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-              />
+            {/* Image Column */}
+            <div className="relative order-2 lg:order-1">
+              {/* Decorative background elements */}
+              <div className="absolute -top-4 -left-4 w-full h-full bg-red-50 rounded-3xl transform -rotate-2 transition-transform hover:rotate-0 duration-500"></div>
+              <div className="absolute -bottom-4 -right-4 w-full h-full bg-gray-100 rounded-3xl transform rotate-2 transition-transform hover:rotate-0 duration-500"></div>
+              
+              <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                <Image
+                  src="/joe-bohannon.webp"
+                  alt="Joe Bohannon - Founder"
+                  fill
+                  className="object-cover hover:scale-105 transition-transform duration-700"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-60"></div>
+              </div>
+              
+              {/* Floating Quote Card */}
+              <div className="absolute bottom-8 left-8 right-8 md:right-auto bg-white/95 backdrop-blur-sm p-6 rounded-xl shadow-lg border-l-4 border-red-600 md:max-w-sm transform translate-y-4 lg:translate-y-8">
+                <p className="text-gray-800 font-medium italic text-lg">"Get it right the first time, every time."</p>
+                <p className="text-red-600 text-sm font-bold mt-2 uppercase tracking-wider">- Joe Bohannon</p>
+              </div>
             </div>
 
-            <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">Meet Joe Bohannon</h2>
-              <h3 className="text-xl text-red-600 font-semibold mb-6">Founder & Lead Pilot</h3>
+            {/* Content Column */}
+            <div className="order-1 lg:order-2">
+              <div className="inline-flex items-center px-4 py-2 rounded-full bg-red-50 text-red-700 text-sm font-bold mb-6 tracking-wide uppercase">
+                <Award className="w-4 h-4 mr-2" />
+                Founder & Lead Pilot
+              </div>
               
-              <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Joe Bohannon, owner of Optimum Dynamics, is a results-driven professional with over a decade of experience in high-definition video and film production. As a veteran Production Sound Mixer based in Phoenix, Arizona, Joe has worked on major productions worldwide, including "House Hunters International," "MLB: The Show," and campaigns for global brands like American Express and Ford Motor Company.
-              </p>
+              <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+                Meet <span className="text-red-600">Joe Bohannon</span>
+              </h2>
               
-              <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                Known for being knowledgeable, personable, and flexible, Joe's philosophy is simple: "Get it right the first time, every time." He brings this same dedication to precision and quality to Canary Drones. By combining his deep understanding of production workflows with advanced aerial cinematography, Joe ensures that every project—whether real estate, construction, or creative—is executed with the highest professional standards.
-              </p>
+              <div className="prose prose-lg text-gray-600 mb-10">
+                <p className="mb-6 leading-relaxed">
+                  Joe Bohannon, owner of <span className="font-semibold text-gray-900">Optimum Dynamics</span>, is a results-driven professional with over a decade of experience in high-definition video and film production.
+                </p>
+                <p className="leading-relaxed">
+                  As a veteran Production Sound Mixer based in Phoenix, Arizona, Joe has worked on major productions worldwide, including <span className="italic text-gray-800">"House Hunters International,"</span> <span className="italic text-gray-800">"MLB: The Show,"</span> and campaigns for global brands like American Express and Ford Motor Company.
+                </p>
+              </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                <div className="flex items-center text-gray-700">
-                  <Award className="text-red-600 mr-3 h-6 w-6 flex-shrink-0" />
-                  <span className="font-medium">FAA Part 107 Certified</span>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="flex items-start p-4 rounded-xl bg-gray-50 hover:bg-red-50 transition-colors duration-300 group border border-gray-100 hover:border-red-100">
+                  <div className="bg-white p-3 rounded-lg shadow-sm group-hover:shadow-md transition-all mr-4 text-red-600 group-hover:text-red-700">
+                    <Award className="h-6 w-6" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-gray-900">FAA Part 107</h4>
+                    <p className="text-sm text-gray-500 mt-1">Certified Commercial Pilot</p>
+                  </div>
                 </div>
-                <div className="flex items-center text-gray-700">
-                  <Camera className="text-red-600 mr-3 h-6 w-6 flex-shrink-0" />
-                  <span className="font-medium">10+ Years Production Exp.</span>
+
+                <div className="flex items-start p-4 rounded-xl bg-gray-50 hover:bg-red-50 transition-colors duration-300 group border border-gray-100 hover:border-red-100">
+                  <div className="bg-white p-3 rounded-lg shadow-sm group-hover:shadow-md transition-all mr-4 text-red-600 group-hover:text-red-700">
+                    <Camera className="h-6 w-6" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-gray-900">10+ Years Exp.</h4>
+                    <p className="text-sm text-gray-500 mt-1">Film & TV Production</p>
+                  </div>
                 </div>
-                <div className="flex items-center text-gray-700">
-                  <Users className="text-red-600 mr-3 h-6 w-6 flex-shrink-0" />
-                  <span className="font-medium">Professional Crew</span>
+
+                <div className="flex items-start p-4 rounded-xl bg-gray-50 hover:bg-red-50 transition-colors duration-300 group border border-gray-100 hover:border-red-100">
+                  <div className="bg-white p-3 rounded-lg shadow-sm group-hover:shadow-md transition-all mr-4 text-red-600 group-hover:text-red-700">
+                    <Users className="h-6 w-6" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-gray-900">Pro Crew</h4>
+                    <p className="text-sm text-gray-500 mt-1">Expert Team Available</p>
+                  </div>
                 </div>
-                <div className="flex items-center text-gray-700">
-                  <CheckCircle className="text-red-600 mr-3 h-6 w-6 flex-shrink-0" />
-                  <span className="font-medium">Fully Insured</span>
+
+                <div className="flex items-start p-4 rounded-xl bg-gray-50 hover:bg-red-50 transition-colors duration-300 group border border-gray-100 hover:border-red-100">
+                  <div className="bg-white p-3 rounded-lg shadow-sm group-hover:shadow-md transition-all mr-4 text-red-600 group-hover:text-red-700">
+                    <CheckCircle className="h-6 w-6" />
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-gray-900">Fully Insured</h4>
+                    <p className="text-sm text-gray-500 mt-1">Complete Liability Coverage</p>
+                  </div>
                 </div>
               </div>
             </div>
