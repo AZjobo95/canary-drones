@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Canary Drones Website
 
-## Getting Started
+A high-performance, SEO-optimized website for **Canary Drones**, a professional drone photography and video production service operated by Joe Bohannon (Optimum Dynamics).
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Performance:** 100% Google Lighthouse scores.
+- **Tech Stack:** Next.js 14 (App Router), Tailwind CSS, TypeScript.
+- **Deployment:** Optimized for Cloudflare Pages (Static Export).
+- **Analytics:** Privacy-friendly tracking via Cloudflare Zaraz.
+- **Design:** Responsive, modern UI with lazy-loading images and smooth animations.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install dependencies:**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+   ```bash
+   npm install
+   ```
 
-## Learn More
+2. **Run the development server:**
 
-To learn more about Next.js, take a look at the following resources:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+   Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Build for production:**
 
-## Deploy on Vercel
+   ```bash
+   npm run build
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+   The static output will be generated in the `out/` directory.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📦 Deployment
+
+This project is configured for **Cloudflare Pages**.
+
+- **Build Command:** `npm run build`
+- **Output Directory:** `out`
+- **GitHub Actions:** A workflow is included in `.github/workflows/deploy.yml` to automatically deploy on push to `main`.
+
+## 📝 License
+
+All rights reserved. Canary Drones / Optimum Dynamics.

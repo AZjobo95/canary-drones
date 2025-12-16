@@ -23,19 +23,23 @@ export default function Home() {
       <section id="about" className="py-20 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-            Welcome to Canary Drones
+            About Joe Bohannon
           </h2>
           <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-            At Canary Drones, we are dedicated to providing the highest quality
-            drone services to meet the needs of our clients. Our team of
-            experienced and licensed pilots use the latest drone technology to
-            capture stunning aerial footage, conduct aerial inspections, and
-            provide a variety of other drone services.
+            Joe Bohannon, owner of Optimum Dynamics, is a results-driven
+            professional with over a decade of experience in high-definition video
+            and film production. Based in Phoenix, Arizona, Joe brings a wealth of
+            knowledge from working on major productions like "House Hunters
+            International" and projects for brands like American Express and Ford
+            Motor Company.
           </p>
           <p className="text-lg text-gray-600 leading-relaxed">
-            Whether you are a homeowner looking to inspect your roof or a business
-            owner in need of aerial photography or videography, we have the
-            expertise and equipment to get the job done right.
+            Now applying his expertise to aerial cinematography, Joe combines his
+            technical precision with a creative eye to deliver stunning drone
+            footage. Whether it's for real estate, construction, or special
+            events, Joe's commitment to quality ensures that every shot is
+            captured with the same high standards that have defined his career in
+            production sound.
           </p>
         </div>
       </section>

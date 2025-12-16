@@ -60,15 +60,15 @@ export default function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start">
                 <Phone className="h-5 w-5 text-red-500 mr-3 mt-1 flex-shrink-0" />
-                <span className="text-gray-400">(555) 123-4567</span>
+                <span className="text-gray-400">602-617-8168</span>
               </li>
               <li className="flex items-start">
                 <Mail className="h-5 w-5 text-red-500 mr-3 mt-1 flex-shrink-0" />
-                <span className="text-gray-400">info@canarydrones.com</span>
+                <span className="text-gray-400">info@optimumdynamics.com</span>
               </li>
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 text-red-500 mr-3 mt-1 flex-shrink-0" />
-                <span className="text-gray-400">123 Drone Way, Tech City, TC 90210</span>
+                <span className="text-gray-400">P.O. Box 2773, Scottsdale, AZ 85252</span>
               </li>
             </ul>
           </div>
