@@ -19,7 +19,7 @@ export default function ConstructionSitesPage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80"
+            src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80"
             alt="Construction Site Aerial View"
             fill
             className="object-cover"
@@ -78,7 +78,7 @@ export default function ConstructionSitesPage() {
             
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1590644365607-1c5a38d07399?auto=format&fit=crop&q=80"
+                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80"
                 alt="Construction Progress"
                 fill
                 className="object-cover"

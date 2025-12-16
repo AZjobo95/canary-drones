@@ -19,7 +19,7 @@ export default function CommercialRealEstatePage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80"
+            src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80"
             alt="Commercial Real Estate Drone View"
             fill
             className="object-cover"
@@ -78,7 +78,7 @@ export default function CommercialRealEstatePage() {
             
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?auto=format&fit=crop&q=80"
+                src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?auto=format&fit=crop&q=80"
                 alt="Office Building Aerial"
                 fill
                 className="object-cover"

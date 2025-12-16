@@ -19,7 +19,7 @@ export default function ResidentialRealEstatePage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80"
+            src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&q=80"
             alt="Residential Real Estate Drone View"
             fill
             className="object-cover"
@@ -75,7 +75,7 @@ export default function ResidentialRealEstatePage() {
             
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80"
+                src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80"
                 alt="Luxury Home Aerial View"
                 fill
                 className="object-cover"

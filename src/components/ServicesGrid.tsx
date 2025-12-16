@@ -9,7 +9,7 @@ const services = [
 			'Sell homes faster and for higher prices with professional aerial photography. We capture the perfect angles to showcase the property and neighborhood context.',
 		icon: Home,
 		image:
-			'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80',
+			'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&q=80',
 		link: '/services/residential-real-estate/',
 	},
 	{
@@ -18,7 +18,7 @@ const services = [
 			'Reduce days on market by 32% with comprehensive drone packages. Perfect for office parks, retail centers, and land development projects.',
 		icon: Building2,
 		image:
-			'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80',
+			'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80',
 		link: '/services/commercial-real-estate/',
 	},
 	{
@@ -27,7 +27,7 @@ const services = [
 			'Track progress with orthomosaic site scans and time-lapse photography. Keep owners and stakeholders informed with regular aerial updates.',
 		icon: HardHat,
 		image:
-			'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80',
+			'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80',
 		link: '/services/construction-sites/',
 	},
 	{
@@ -36,7 +36,7 @@ const services = [
 			'Capture the magic of your special day from a unique perspective. We provide discreet, professional coverage for weddings, festivals, and corporate events.',
 		icon: Camera,
 		image:
-			'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80',
+			'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80',
 		link: '/services/events-weddings/',
 	},
 	{
@@ -45,7 +45,7 @@ const services = [
 			'Equipped with thermal cameras for day and night operations. We assist local authorities and organizations in locating missing persons or pets.',
 		icon: Search,
 		image:
-			'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80',
+			'https://images.unsplash.com/photo-1474044159687-1ee9fc5cfd1c?auto=format&fit=crop&q=80',
 		link: '/services/search-rescue/',
 	},
 	{

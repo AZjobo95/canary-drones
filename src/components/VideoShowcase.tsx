@@ -1,4 +1,5 @@
 import { Play } from 'lucide-react';
+import Image from 'next/image';
 
 export default function VideoShowcase() {
   return (
@@ -32,15 +33,21 @@ export default function VideoShowcase() {
           </div>
           
           <div className="relative aspect-video bg-gray-800 rounded-xl overflow-hidden shadow-2xl border border-gray-700 group cursor-pointer">
-            {/* Placeholder for video thumbnail */}
-            <div className="absolute inset-0 bg-gradient-to-br from-gray-800 to-black flex items-center justify-center">
-              <div className="w-20 h-20 bg-red-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+            <Image
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80"
+              alt="Commercial Real Estate Video Thumbnail"
+              fill
+              className="object-cover opacity-60 group-hover:scale-105 transition-transform duration-700"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+            />
+            <div className="absolute inset-0 bg-gradient-to-br from-black/60 to-black/20 flex items-center justify-center">
+              <div className="w-20 h-20 bg-red-600/90 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform backdrop-blur-sm">
                 <Play size={32} fill="white" className="ml-1" />
               </div>
             </div>
             <div className="absolute bottom-4 left-4 right-4">
-              <p className="text-white font-bold text-lg">Commercial Real Estate Showcase</p>
-              <p className="text-gray-400 text-sm">4K Drone Footage • 2:30</p>
+              <p className="text-white font-bold text-lg drop-shadow-md">Commercial Real Estate Showcase</p>
+              <p className="text-gray-200 text-sm drop-shadow-md">4K Drone Footage • 2:30</p>
             </div>
           </div>
         </div>

@@ -19,8 +19,8 @@ export default function AboutPage() {
       <section className="relative h-[50vh] min-h-[400px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80"
-            alt="Drone Pilot Operating"
+            src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&q=80"
+            alt="Drone Pilot Team"
             fill
             className="object-cover"
             priority
@@ -43,7 +43,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://productionsoundmixer.org/wp-content/themes/optimumdynamics2/images/img11.png"
+                src="/joe-bohannon.webp"
                 alt="Joe Bohannon - Founder"
                 fill
                 className="object-cover"

@@ -19,7 +19,7 @@ export default function EventsWeddingsPage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80"
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80"
             alt="Wedding Event Aerial View"
             fill
             className="object-cover"
@@ -78,7 +78,7 @@ export default function EventsWeddingsPage() {
             
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1533174072545-e8d4aa97edf9?auto=format&fit=crop&q=80"
+                src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&q=80"
                 alt="Outdoor Event Aerial"
                 fill
                 className="object-cover"

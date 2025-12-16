@@ -17,7 +17,7 @@ const services = [
     description: 'Elevate your property listings with stunning aerial imagery. We capture high-resolution photos and 4K video that highlight the property\'s best features and its surrounding neighborhood context.',
     features: ['High-Resolution Aerial Photos', '4K Cinematic Video Tours', 'Neighborhood Context Shots', '24-Hour Turnaround'],
     icon: Home,
-    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80',
+    image: 'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&q=80',
     link: '/services/residential-real-estate/',
   },
   {
@@ -26,7 +26,7 @@ const services = [
     description: 'Give investors and potential tenants a comprehensive view of your commercial property. Our drone services are perfect for office parks, retail centers, industrial complexes, and land development projects.',
     features: ['Large-Scale Site Overviews', 'Traffic Flow Analysis', 'Marketing Video Production', 'Detailed Property Mapping'],
     icon: Building2,
-    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80',
+    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80',
     link: '/services/commercial-real-estate/',
   },
   {
@@ -35,7 +35,7 @@ const services = [
     description: 'Keep your project on track and stakeholders informed with regular aerial updates. We provide orthomosaic mapping, progress tracking, and safety inspections for construction sites of all sizes.',
     features: ['Orthomosaic Site Mapping', 'Progress Time-Lapse', 'Safety Inspection Imagery', '3D Modeling Data'],
     icon: HardHat,
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&q=80',
+    image: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80',
     link: '/services/construction-sites/',
   },
   {
@@ -44,7 +44,7 @@ const services = [
     description: 'Capture the scale and emotion of your special event from the sky. Our discreet, professional pilots work seamlessly with your ground team to provide unique perspectives of weddings, festivals, and corporate gatherings.',
     features: ['Live Streaming Capabilities', 'Cinematic Highlight Reels', 'Group Aerial Portraits', 'Discreet Operation'],
     icon: Camera,
-    image: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&q=80',
+    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80',
     link: '/services/events-weddings/',
   },
   {
@@ -53,7 +53,7 @@ const services = [
     description: 'When every second counts, our thermal-equipped drones provide critical support to first responders. We assist in locating missing persons and pets in difficult terrain, day or night.',
     features: ['Thermal Imaging', 'Night Vision Capabilities', 'Rapid Deployment', 'Real-Time Video Downlink'],
     icon: Search,
-    image: 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80',
+    image: 'https://images.unsplash.com/photo-1474044159687-1ee9fc5cfd1c?auto=format&fit=crop&q=80',
     link: '/services/search-rescue/',
   },
   {
@@ -76,7 +76,7 @@ export default function ServicesPage() {
       <section className="relative h-[50vh] min-h-[400px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1508614589041-895b8c9e695e?auto=format&fit=crop&q=80"
+            src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80"
             alt="Drone Services Overview"
             fill
             className="object-cover"

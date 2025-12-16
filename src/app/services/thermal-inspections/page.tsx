@@ -19,8 +19,8 @@ export default function ThermalInspectionsPage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80"
-            alt="Thermal Inspection Drone"
+            src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&q=80"
+            alt="Solar Farm Thermal Inspection"
             fill
             className="object-cover"
             priority
@@ -78,8 +78,8 @@ export default function ThermalInspectionsPage() {
             
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1513828583688-c29a7f99ad13?auto=format&fit=crop&q=80"
-                alt="Thermal Imaging Analysis"
+                src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80"
+                alt="Industrial Inspection"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"

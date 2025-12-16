@@ -5,11 +5,11 @@ export default function myImageLoader({ src, width, quality }: { src: string, wi
     const url = new URL(src)
     url.searchParams.set('w', width.toString())
     url.searchParams.set('q', (quality || 75).toString())
-    url.searchParams.set('auto', 'format')
+    url.searchParams.set('auto', 'format') // This ensures Unsplash serves WebP/AVIF if supported
+    url.searchParams.set('fm', 'webp') // Explicitly request WebP as a fallback preference
     return url.toString()
   }
   
-  // Return original src for other domains (like productionsoundmixer.org)
-  // as we can't optimize them dynamically without a proxy
+  // Return original src for other domains
   return src
 }

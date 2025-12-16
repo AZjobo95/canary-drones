@@ -19,8 +19,8 @@ export default function SearchRescuePage() {
       <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center text-white">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&q=80"
-            alt="Search and Rescue Drone"
+            src="https://images.unsplash.com/photo-1474044159687-1ee9fc5cfd1c?auto=format&fit=crop&q=80"
+            alt="Search and Rescue - Grand Canyon Terrain"
             fill
             className="object-cover"
             priority
@@ -78,8 +78,8 @@ export default function SearchRescuePage() {
             
             <div className="relative h-[600px] rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="https://images.unsplash.com/photo-1581092921461-eab62e97a782?auto=format&fit=crop&q=80"
-                alt="Thermal Drone View"
+                src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&q=80"
+                alt="Rugged Terrain Search Area"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
