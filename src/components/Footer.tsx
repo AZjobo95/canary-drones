@@ -15,16 +15,16 @@ export default function Footer() {
               Premier drone service provider delivering high-quality aerial photography and videography solutions.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
+              <a href="#" className="text-gray-400 hover:text-white transition-colors" aria-label="Facebook" rel="noopener noreferrer" target="_blank">
                 <Facebook size={20} />
               </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
+              <a href="#" className="text-gray-400 hover:text-white transition-colors" aria-label="Instagram" rel="noopener noreferrer" target="_blank">
                 <Instagram size={20} />
               </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors" aria-label="YouTube">
+              <a href="#" className="text-gray-400 hover:text-white transition-colors" aria-label="YouTube" rel="noopener noreferrer" target="_blank">
                 <Youtube size={20} />
               </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors" aria-label="Twitter">
+              <a href="#" className="text-gray-400 hover:text-white transition-colors" aria-label="Twitter" rel="noopener noreferrer" target="_blank">
                 <Twitter size={20} />
               </a>
             </div>

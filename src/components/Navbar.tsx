@@ -34,7 +34,7 @@ export default function Navbar() {
             </Link>
             <Link 
               href="#contact" 
-              className="bg-red-600 text-white px-5 py-2 rounded-md font-medium hover:bg-red-700 transition-colors"
+              className="bg-red-600 text-white px-5 py-2 rounded-md font-medium hover:bg-red-700 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2"
             >
               Schedule Now
             </Link>
