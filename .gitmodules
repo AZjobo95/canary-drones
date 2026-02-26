@@ -1,0 +1,3 @@
+[submodule "canary-drones"]
+	path = canary-drones
+	url = https://github.com/AZjobo95/canary-drones.git
